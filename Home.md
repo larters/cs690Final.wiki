@@ -48,7 +48,7 @@ to create an application to help Zoe to track what is available in fridge, remem
 
 * UC5:Zoe request meal plan from recipe book
 * * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
-* * [FR7:meal plan shall be provided based on what is available in fridge, using recipe from recipe book ](https://github.com/larters/cs690Final/issues/7)
+* * [FR7:meal plan shall be auto-generated based on what is available in fridge, using recipe from recipe book ](https://github.com/larters/cs690Final/issues/7)
 
 * UC6:Zoe cooked one recipe(consumed ingredients)
 * * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
