@@ -29,22 +29,22 @@ here is the assigned scenario:
 to create an application to help Zoe to track what is available, remember recipes and plan meal.
 
 # use cases
-* Zoe buy new food and keep in fridge
+* UC1:Zoe buy new food and keep in fridge
 * * [FR1:fridge shall be able to keep track what is available](https://github.com/larters/cs690Final/issues/1)
 * * [FR3:fridge shall be able to add ingredients](https://github.com/larters/cs690Final/issues/3)
 
-* Zoe eat some food from fridge as snack
+* UC2:Zoe eat some food from fridge as snack(or remove because of expiration)
 * * [FR4:fridge shall be able to remove ingredients ](https://github.com/larters/cs690Final/issues/4)
 
-* Zoe find new recipe
+* UC3:Zoe find new recipe
 * * [FR2:recipe book shall keep recipes](https://github.com/larters/cs690Final/issues/2)
 * * [FR5:recipe book shall be able to add new recipe](https://github.com/larters/cs690Final/issues/5)
 
 
-* Zoe remove old recipe, when not used any more
+* UC4:Zoe remove old recipe, when not used any more
 * * [FR6:recipe book shall be able to remove old recipe](https://github.com/larters/cs690Final/issues/6)
 
-* Zoe request meal plan from recipe book
+* UC5:Zoe request meal plan from recipe book
 * * [FR7:meal plan shall be provided based on what is available in fridge, using recipe from recipe book ](https://github.com/larters/cs690Final/issues/7)
 
 
