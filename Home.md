@@ -44,6 +44,7 @@ to create an application to help Zoe to track what is available, remember recipe
 
 * UC4:Zoe remove old recipe, when not used any more
 * * [FR6:recipe book shall be able to remove old recipe](https://github.com/larters/cs690Final/issues/6)
+* * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
 
 * UC5:Zoe request meal plan from recipe book
 * * [FR7:meal plan shall be provided based on what is available in fridge, using recipe from recipe book ](https://github.com/larters/cs690Final/issues/7)
