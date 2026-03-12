@@ -2,7 +2,7 @@ Welcome to the cs690Final wiki!
 
 here is the assigned scenario:
 
-Scenario: A Day in the Life of Zoe
+# **Scenario: A Day in the Life of Zoe**
 
 > Morning 
 
@@ -24,5 +24,5 @@ Scenario: A Day in the Life of Zoe
 
 > Back home, Zoe scrolls through a recipe blog for inspiration. She saves a few recipes but knows she’ll forget about them unless she writes them down. “I need a better way to plan my meals and track what I have,” she thinks, jotting down ideas in her notebook. 
 
-
+# **Business requirement **
 
