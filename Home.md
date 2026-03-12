@@ -28,7 +28,7 @@ here is the assigned scenario:
 # Business requirement 
 to create an application to help Zoe to track what is available, remember recipes and plan meal.
 
-# use cases
+# Use Cases
 * UC1:Zoe buy new food and keep in fridge
 * * [FR1:fridge shall be able to keep track what is available](https://github.com/larters/cs690Final/issues/1)
 * * [FR3:fridge shall be able to add ingredients](https://github.com/larters/cs690Final/issues/3)
@@ -63,5 +63,6 @@ to create an application to help Zoe to track what is available, remember recipe
 > also the biggest headache is planning, so automatically provide meal plan will be very valuable for customer.
 > as the mid priority is to add/remove for managing data.
 
-# prototype
+
+# Prototype
 <img width="1067" height="484" alt="image" src="https://github.com/user-attachments/assets/61d01160-50b8-4bee-8aba-4b29aa116998" />
