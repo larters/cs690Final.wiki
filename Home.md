@@ -51,7 +51,7 @@ to create an application to help Zoe to track what is available, remember recipe
 
 # Constraints
 
-    These are the hard constraints of the project. You just put these in to the wiki (2pts).
+    These are the hard constraints of the project. 
 
         The UI will be console-based.
 
