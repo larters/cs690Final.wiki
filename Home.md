@@ -28,4 +28,4 @@ here is the assigned scenario:
 # Business requirement 
 to create an application to help Zoe to track what is available, remember recipes and plan meal.
 
-**# use cases**
+# use cases
