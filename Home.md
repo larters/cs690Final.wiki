@@ -29,3 +29,6 @@ here is the assigned scenario:
 to create an application to help Zoe to track what is available, remember recipes and plan meal.
 
 # use cases
+* Zoe buy new food and keep in fridge
+* * [FR1:fridge shall be able to keep track what is available](https://github.com/larters/cs690Final/issues/1)
+
