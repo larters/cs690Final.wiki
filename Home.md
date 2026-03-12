@@ -31,4 +31,13 @@ to create an application to help Zoe to track what is available, remember recipe
 # use cases
 * Zoe buy new food and keep in fridge
 * * [FR1:fridge shall be able to keep track what is available](https://github.com/larters/cs690Final/issues/1)
+* * [FR3:fridge shall be able to add ingredients](https://github.com/larters/cs690Final/issues/3)
+
+* Zoe eat some food from fridge as snack
+* * [FR4:fridge shall be able to remove ingredients ](https://github.com/larters/cs690Final/issues/4)
+
+* Zoe find new recipe
+* * [FR2:recipe book shall keep recipes](https://github.com/larters/cs690Final/issues/2)
+* * [FR3:fridge shall be able to add ingredients](https://github.com/larters/cs690Final/issues/3)
+
 
