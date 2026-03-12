@@ -59,6 +59,6 @@ to create an application to help Zoe to track what is available, remember recipe
 
 
 # Prioritization
-> the highest priority is too keep info, about available ingredients and learned recipe, which will be kept in local files so you can access whenever you start the application
+> the highest priority is too keep info, about available ingredients and learned recipe, which will be kept in local files so you can access whenever you start the application.
 > also the biggest headache is planning, so automatically provide meal plan will be very valuable for customer.
 > as the mid priority is to add/remove for managing data.
