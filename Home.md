@@ -47,8 +47,12 @@ to create an application to help Zoe to track what is available, remember recipe
 * * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
 
 * UC5:Zoe request meal plan from recipe book
+* * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
 * * [FR7:meal plan shall be provided based on what is available in fridge, using recipe from recipe book ](https://github.com/larters/cs690Final/issues/7)
 
+* UC6:Zoe cooked one recipe(consumed ingredients)
+* * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
+* * [FR10:cooked following one recipe](https://github.com/larters/cs690Final/issues/11)
 
 
 # Constraints
