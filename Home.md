@@ -34,7 +34,7 @@ to create an application to help Zoe to track what is available, remember recipe
 * * [FR3:fridge shall be able to add ingredients](https://github.com/larters/cs690Final/issues/3)
 
 * UC2:Zoe eat some food from fridge as snack(or remove because of expiration)
-* * [FR4:fridge shall be able to remove ingredients ](https://github.com/larters/cs690Final/issues/8)
+* * [FR4:fridge shall be able to remove ingredients ](https://github.com/larters/cs690Final/issues/4)
 * * [FR8:fridge shall provide list of current inventory](https://github.com/larters/cs690Final/issues/9)
 
 * UC3:Zoe find new recipe
