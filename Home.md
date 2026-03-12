@@ -54,6 +54,9 @@ to create an application to help Zoe to track what is available, remember recipe
 * * [FR9:list all learned recipes ](https://github.com/larters/cs690Final/issues/10)
 * * [FR10:cooked following one recipe](https://github.com/larters/cs690Final/issues/11)
 
+# Non-functional requirements (NFR)
+* * [NF1:all result shall be provided within one second](https://github.com/larters/cs690Final/issues/8)
+* * [NF2:intuitive menu ](https://github.com/larters/cs690Final/issues/12)
 
 # Constraints
 
