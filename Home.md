@@ -62,3 +62,6 @@ to create an application to help Zoe to track what is available, remember recipe
 > the highest priority is too keep info, about available ingredients and learned recipe, which will be kept in local files so you can access whenever you start the application.
 > also the biggest headache is planning, so automatically provide meal plan will be very valuable for customer.
 > as the mid priority is to add/remove for managing data.
+
+# prototype
+<img width="1067" height="484" alt="image" src="https://github.com/user-attachments/assets/61d01160-50b8-4bee-8aba-4b29aa116998" />
