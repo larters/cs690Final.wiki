@@ -26,7 +26,7 @@ here is the assigned scenario:
 
 
 # Business requirement 
-to create an application to help Zoe to track what is available in fridge, remember recipes and plan meal.
+To create an application to help Zoe to track what is available in fridge, remember recipes and plan meal.
 
 # Use Cases
 * UC1:Zoe buy new food and keep in fridge
