@@ -1,0 +1,31 @@
+here is the UI you will see when using this application:
+
+# Top menu:
+
+<img width="170" height="96" alt="image" src="https://github.com/user-attachments/assets/5208e5cc-0d80-4a34-b92e-11f199cf5dce" />
+
+# In fridge mode:
+
+<img width="183" height="94" alt="image" src="https://github.com/user-attachments/assets/7f39b26b-57a1-493d-afa3-a1441d8ff662" />
+
+# here is an example of ingredient list:
+
+<img width="232" height="85" alt="image" src="https://github.com/user-attachments/assets/83b46af7-d41c-44c1-8c65-991a64c30128" />
+
+# recipe book menu:
+
+<img width="179" height="65" alt="image" src="https://github.com/user-attachments/assets/c72d81f9-e8fe-4bc7-9963-fcb4871e770b" />
+
+# here is an example of recipe list:
+
+<img width="375" height="108" alt="image" src="https://github.com/user-attachments/assets/1336ac5d-fbb7-4062-a9a5-11333209a18e" />
+
+# cook menu:
+
+<img width="377" height="105" alt="image" src="https://github.com/user-attachments/assets/788454d4-c6fc-4a00-ba04-6780bc3b5480" />
+
+# at last, you can request auto-generated plan for next week:
+
+<img width="409" height="104" alt="image" src="https://github.com/user-attachments/assets/5f2ea88b-561d-4d4b-aacd-1da91dba76fe" />
+
+
