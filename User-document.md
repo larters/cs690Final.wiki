@@ -1,6 +1,6 @@
 # about how to use this application 
 
-# first please download the CS690.zip from release page, and unzip on your PC
+# first please download the CS690.zip from release page(Assets), and unzip on your PC
 
 * 1, select fridge
 <img width="170" height="96" alt="image" src="https://github.com/user-attachments/assets/b88def27-3b98-435a-99a4-3c2b9e9396b0" />
