@@ -1,7 +1,7 @@
 
 # Download the release from GitHub
 
-https://github.com/larters/cs690Final/releases
+* go to https://github.com/larters/cs690Final/releases
 
 * Extract the downloaded zip file.
 
@@ -9,4 +9,4 @@ https://github.com/larters/cs690Final/releases
 
 * Run the application via CLI
 
-* * `dotnet mealPlanner.dll`
+* `dotnet mealPlanner.dll`
