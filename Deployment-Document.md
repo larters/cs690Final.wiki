@@ -9,5 +9,4 @@ https://github.com/larters/cs690Final/releases
 
 * Run the application via CLI
 
-* * dotnet mealPlanner.dll
 * * `dotnet mealPlanner.dll`
