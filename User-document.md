@@ -4,6 +4,7 @@
 * unzip and run 
 * * dotnet mealPlanner.dll
 
+# About UI
 * 1, select fridge
 <img width="170" height="96" alt="image" src="https://github.com/user-attachments/assets/b88def27-3b98-435a-99a4-3c2b9e9396b0" />
 
