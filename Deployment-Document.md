@@ -7,6 +7,6 @@
 
 * Navigate to the extracted folder.
 
-* Run the application via CLI
+# Run the application via CLI
 
 * `dotnet mealPlanner.dll`
