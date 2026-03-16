@@ -5,6 +5,7 @@
 * * dotnet mealPlanner.dll
 
 # only fridge feature available now!
+# others under development!
 
 # About UI
 * 1, select fridge
