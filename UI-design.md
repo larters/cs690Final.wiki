@@ -2,7 +2,7 @@ here is the UI you will see when using this application:
 
 # Top menu:
 
-<img width="170" height="96" alt="image" src="https://github.com/user-attachments/assets/5208e5cc-0d80-4a34-b92e-11f199cf5dce" />
+<img width="206" height="121" alt="image" src="https://github.com/user-attachments/assets/55335c05-7b5f-465c-a270-b975a62e6072" />
 
 # In fridge mode:
 
