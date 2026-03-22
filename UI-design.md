@@ -10,7 +10,7 @@ here is the UI you will see when using this application:
 
 # here is an example of ingredient list:
 
-<img width="232" height="85" alt="image" src="https://github.com/user-attachments/assets/83b46af7-d41c-44c1-8c65-991a64c30128" />
+<img width="436" height="241" alt="image" src="https://github.com/user-attachments/assets/dd34930b-7bbb-4fd5-bb5e-fe9e32f4132d" />
 
 # recipe book menu:
 
