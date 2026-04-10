@@ -9,7 +9,10 @@
 * * git clone https://github.com/larters/cs690Final.git
 
 # Testing
-* TBD
+* go to the cs690Final/mealPlanner folder and run the following
+* * dotnet test
+
+
 
 # Running
 * go to the cs690Final/mealPlanner/mealPlanner folder and run the following
