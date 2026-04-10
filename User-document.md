@@ -29,5 +29,27 @@
 * 6, list all ingredient
 <img width="237" height="74" alt="image" src="https://github.com/user-attachments/assets/cf7e6123-e2b7-4f47-bdea-6f8b02d3bfa8" />
 
+* 7, select recipe book
+<img width="210" height="135" alt="image" src="https://github.com/user-attachments/assets/387778da-1e9e-43b8-bd89-41a67a42b493" />
+
+* 8, list all recipe
+<img width="209" height="78" alt="image" src="https://github.com/user-attachments/assets/b1baea4c-995c-45e2-a47b-277ab6871ba5" />
+
+* 9, add recipe
+<img width="209" height="86" alt="image" src="https://github.com/user-attachments/assets/59970bd6-16f0-4ddd-be05-e9d6f87f89e2" />
+
+* 10, remove recipe
+<img width="200" height="80" alt="image" src="https://github.com/user-attachments/assets/9e6b22d1-c6f4-44fb-96b9-f34e5ad340bd" />
+
+* 11, cook one recipe
+<img width="237" height="130" alt="image" src="https://github.com/user-attachments/assets/72d15405-3e50-43c7-9ace-e813856800b5" />
+
+* 12, select from recipe list
+<img width="454" height="184" alt="image" src="https://github.com/user-attachments/assets/f8ef7972-3b02-425d-b3f3-7dc9b3dfcc29" />
+
+* 13, request meal plan for next week
+<img width="260" height="126" alt="image" src="https://github.com/user-attachments/assets/c1c44d6f-3af9-46fb-a55e-beab1ab80bef" />
+<img width="528" height="146" alt="image" src="https://github.com/user-attachments/assets/534fcce1-56f2-4a99-bcfe-db305b9d1676" />
+
 
 
