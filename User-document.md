@@ -41,7 +41,7 @@
 * 10, remove recipe
 <img width="200" height="80" alt="image" src="https://github.com/user-attachments/assets/9e6b22d1-c6f4-44fb-96b9-f34e5ad340bd" />
 
-* 11, cook one recipe
+* 11, cook one recipe from list
 <img width="237" height="130" alt="image" src="https://github.com/user-attachments/assets/72d15405-3e50-43c7-9ace-e813856800b5" />
 
 * 12, select from recipe list
