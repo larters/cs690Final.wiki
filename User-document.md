@@ -15,7 +15,7 @@
 <img width="240" height="76" alt="image" src="https://github.com/user-attachments/assets/7b14f006-c398-49bc-8210-817379c90cc4" />
 
 
-* 3, enter what you want to add
+* 3, (FR3)enter what you want to add
 <img width="420" height="46" alt="image" src="https://github.com/user-attachments/assets/4c99892e-2395-4289-97ec-b4ca7983777d" />
 
 
