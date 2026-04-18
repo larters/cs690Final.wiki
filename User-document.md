@@ -4,8 +4,8 @@
 * unzip and run 
 * * dotnet mealPlanner.dll
 
-# only fridge feature available now!
-# others under development!
+# All feature available now!
+
 
 # About UI
 * 1, (FR1)select fridge
